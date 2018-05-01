@@ -13,5 +13,6 @@
 * **Create Release** - A release will be created with the given Package Version and Release Name.
 * **Release/Populate Release** - Populate Release button will fetch all the available releases created in the specified channel. <br>The Required Release is to be selected for deploying.
 * **Environments/Populate Environments** - The populate Environments button will fetch all the available environments for deployment process.
+* **Deploy Release** - This will trigger the deployment of the selected Release into the specified Environment. <br>On Successful triggering of Deployment, the Octopus dashboard will be displayed in the default browser automatically.
 
 
