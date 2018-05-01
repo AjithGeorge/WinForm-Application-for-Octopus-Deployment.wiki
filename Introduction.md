@@ -22,6 +22,6 @@
 * **Deployment Variables/Parameters** - These are the custom variables set in octopus for facilitating deployment process.
 <br>(_The Text-boxes corresponding to the labels: "Block on Data..."_)
 <br>These Variables should be according to your deployment process. <br>Provided is only an example from a project.
-More about [Octopus Variables](https://octopus.com/docs/deployment-process/variables)
+More details about Variables available at [Octopus Variables](https://octopus.com/docs/deployment-process/variables)
 
 
