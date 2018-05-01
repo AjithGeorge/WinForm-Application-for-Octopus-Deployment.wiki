@@ -14,10 +14,13 @@
 * **Release/Populate Release** - Populate Release button will fetch all the available releases created in the specified channel. <br>The Required Release is to be selected for deploying.
 * **Environments/Populate Environments** - The populate Environments button will fetch all the available environments for deployment process.
 * **Deploy Release** - This will trigger the deployment of the selected Release into the specified Environment. <br>On Successful triggering of Deployment, the Octopus dashboard will be displayed in the default browser automatically.
-* **Rich Text Box** - This Serves as a Console for displaying the progress/success message and any alerts/warnings if any. 
+* **Rich Text Box** - This Serves as a Console for displaying the progress/success message and alerts/warnings if any. 
 ***
 ### 3. Advanced Deployment
 * **Steps to be skipped** - Ticked Steps will be skipped in the deployment process.
 <br>The Step details (names and values) are hard-coded (as they don't change often and improved performance is obtained than dynamic loading of the same). Details are provided in the Code Walk-though Page. 
+* **Deployment Variables/Parameters** - These are the custom variables set in octopus for facilitating deployment process.
+<br>(_The Text-boxes corresponding to the labels: "Block on Data..."_)
+<br>These Variables should be according to your deployment process. Provided is only an example from a project.
 
 
