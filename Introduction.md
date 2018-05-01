@@ -21,7 +21,7 @@
 <br>The Step details (names and values) are hard-coded (as they don't change often and improved performance is obtained than dynamic loading of the same). Details are provided in the Code Walk-though Page. 
 * **Deployment Variables/Parameters** - These are the custom variables set in octopus for facilitating deployment process.
 <br>(_The Text-boxes corresponding to the labels: "Block on Data..."_)
-<br>These Variables should be according to your deployment process. Provided is only an example from a project.
-<br>More about [Octopus Variables?](https://octopus.com/docs/deployment-process/variables)
+<br>These Variables should be according to your deployment process. <br>Provided is only an example from a project.
+More about [Octopus Variables?](https://octopus.com/docs/deployment-process/variables)
 
 
