@@ -3,9 +3,15 @@
 ### 1. Application UI Preview
 ![](https://github.com/AjithGeorge/WinForm-Application-for-Octopus-Deployment/blob/master/UI%20Preview.png?raw=true)
 
+***
 ### 2. Different Elements Explained
 
-* API KEY - used for Authentication Purpose [ "_Remember Me_" option saves the data in user configuration file ]
-* Channels -
+* **API KEY** - Used for Authentication Purpose [ "_Remember Me_" option saves the data in user configuration file ]
+* **Channels** - **Populate Channels** will fetch all the available channels for the project.<br/> More Details on Channels available at [Octopus Channels](https://octopus.com/docs/deployment-process/channels)
+* **Package Version** - Specify the Version of the Package to be used for creating Release Example: 8.65.3.1-pr1001
+* **Release Name** - Specify Name of the Release. Example: 8.65.3.1-pr1001-V1 <br> The Package Version and Release Name are to filled in case if user need to create a new release.
+* **Create Release** - A release will be created with the given Package Version and Release Name.
+* **Release/Populate Release** - Populate Release button will fetch all the available releases created in the specified channel. <br>The Required Release is to be selected for deploying.
+* **Environments/Populate Environments** - The populate Environments button will fetch all the available environments for deployment process.
 
 
